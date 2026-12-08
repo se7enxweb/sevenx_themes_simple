@@ -31,7 +31,7 @@
                 <button type="submit" class="simple-search-button">{'Search'|i18n( 'design/admin/content/search' )}</button>
                 {include uri='design:parts/front_search_suggest.tpl'}
             </form>
-            <a href="/shop/cart"><i class="fa-solid fa-cart-shopping fa-2xl"></i></a>
+            <a href={concat( '/shop/', cond( ezini_hasvariable( 'BasketSettings', 'BasketViewName', 'shop.ini' ), ezini( 'BasketSettings', 'BasketViewName', 'shop.ini' ), 'basket' ) )|ezurl}><i class="fa-solid fa-cart-shopping fa-2xl"></i></a>
     </nav>
   </header>
   <!-- Header area: END -->
